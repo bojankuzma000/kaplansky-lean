@@ -1,0 +1,128 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Kaplansky’s problem for Banach algebras in Lean 4"
+  description: >-
+    We formalize selected theorems of Aznay and Chabbabi for unital complex
+    Banach algebras. A surjective complex-linear map into a semisimple
+    algebra that sends invertible elements to invertible elements is
+    continuous. Its kernel is a closed two-sided ideal containing the radical
+    of the source. It preserves squares if it is unital, and in general it
+    does so after left normalization by the inverse of its value at one.
+    This also gives a weighted square identity. Between semisimple algebras,
+    a unital surjective complex-linear spectral isometry is a Jordan
+    isomorphism, and equality of spectra already forces unitality. For a
+    unital surjective complex-linear map into a semisimple algebra, spectral
+    inclusion implies square preservation and equality of spectra after
+    passage to the quotient by the kernel.
+  authors: ["Ilja Gogić", "Bojan Kuzma"]
+  responsible_maintainers: ["Bojan Kuzma"]
+  license: Apache-2.0
+sources:
+  - title: Spectral isometries and invertibility preservers on Banach algebras
+    authors: ["Zakariae Aznay", "Fadil Chabbabi"]
+    id: https://arxiv.org/abs/2611.26462v1
+    type: paper
+    location: "Theorem 1.1, Corollary 1.2, Proposition 5.2 and the forward implication of Corollary 5.4(i)"
+    relationship: formalizes
+    note: >-
+      Source of the mathematical results and proof strategy. The proof
+      adaptations and the limits of coverage are described in the README.
+      No source-author participation or endorsement is claimed.
+related_formalizations:
+  - id: https://github.com/MColbrook/Proof-of-the-spectral-isometry-conjecture-for-C-star-algebras/tree/e08ba6700e58aff2ba00565b83ee24b71b226ed8
+    relationship: independent
+    note: >-
+      The earlier formalization by Matthew J. Colbrook and George Stepaniants
+      concerns unital C*-algebras. We use no code from it. Our source for the
+      general semisimple Banach-algebra theorem is Aznay and Chabbabi.
+classification:
+  arxiv: [math.FA, math.OA]
+  msc2020: ["47B48", "46H05", "47A10"]
+status:
+  scope: >-
+    Seven compared declarations, including equivalent formulations and a
+    consequence, with two further checks of statement interfaces. The seven
+    holes in Challenge.lean are deliberate reference placeholders only.
+    The solution does not use any of them. No claim is made to formalize the
+    full paper, its reverse directions, or every result cited therein.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - declaration: Kaplansky.kaplansky
+      file: Solution.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: comparator.json
+      literature_dependencies: []
+    - declaration: Kaplansky.spectral_isometry
+      file: Solution.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: comparator.json
+      literature_dependencies: []
+    - declaration: Kaplansky.spectrum_preserver
+      file: Solution.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: comparator.json
+      literature_dependencies: []
+    - declaration: Kaplansky.proposition_5_2
+      file: Solution.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: comparator.json
+      literature_dependencies: []
+    - declaration: Kaplansky.kaplansky_normalized
+      file: Solution.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: comparator.json
+      literature_dependencies: []
+    - declaration: Kaplansky.kaplansky_weighted
+      file: Solution.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: comparator.json
+      literature_dependencies: []
+    - declaration: Kaplansky.spectral_inclusion
+      file: Solution.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: comparator.json
+      literature_dependencies: []
+automation:
+  methods:
+    - method: agent
+      framework: OpenAI Codex in ChatGPT
+      tool_setup: >-
+        The agent used the preprint and worked iteratively with Lean 4,
+        Mathlib, compilation diagnostics and shell tools. It translated
+        statements, designed proof adaptations, wrote the proof and additional
+        checks, and prepared the comparison files and documentation.
+      prompting_notes: >-
+        Bojan Kuzma initiated the project, specified the target result and
+        requested a close examination of assumptions, statement fidelity,
+        proof completeness and dependencies.
+  notes: >-
+    Ilja Gogić and Bojan Kuzma are equal coauthors of the formalization,
+    listed alphabetically by surname. Bojan Kuzma maintains the repository.
+    Codex in ChatGPT generated the Lean code and the adapted arguments.
+fidelity:
+  divergences: >-
+    The paper assumes complex algebras and units of norm one, which exclude
+    the zero algebra. The explicit nontriviality hypotheses follow from this.
+    We use a resolvent maximum principle for the boundary argument, comparison
+    bounds with additive slack instead of the sharp constants of Proposition
+    3.1, and direct algebraic arguments for the square law and quotient.
+    The forward part of Corollary 5.4(i) is expressed through square
+    preservation after normalization. The converse and the classification
+    beyond the listed statements are outside the comparison.
+review:
+  status: self-assessed
+  notes: >-
+    The development agent checked the source statements, compiled the Lean
+    files, replayed the two proof modules relative to their imports and
+    inspected the axioms. The same agent wrote the two interface checks.
+    No independent human review or source-author certification is asserted.

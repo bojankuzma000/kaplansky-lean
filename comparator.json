@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Kaplansky.kaplansky",
+    "Kaplansky.spectral_isometry",
+    "Kaplansky.spectrum_preserver",
+    "Kaplansky.proposition_5_2",
+    "Kaplansky.kaplansky_normalized",
+    "Kaplansky.kaplansky_weighted",
+    "Kaplansky.spectral_inclusion"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

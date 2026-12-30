@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+type: software
+message: >-
+  Cite this software for the Lean formalization and give the exact release
+  or commit used. Cite Zakariae Aznay and Fadil Chabbabi, arXiv:2611.26462v1,
+  for the mathematical results.
+title: "Kaplansky’s problem for Banach algebras in Lean 4"
+authors:
+  - family-names: Gogić
+    given-names: Ilja
+  - family-names: Kuzma
+    given-names: Bojan
+license: Apache-2.0
+abstract: >-
+  Lean 4 proofs of selected results of Aznay and Chabbabi on invertibility
+  preservers, spectral isometries and Jordan maps of complex Banach algebras.
+  Ilja Gogić and Bojan Kuzma are equal coauthors of the formalization.
+  The names are listed alphabetically by surname.
+  Codex in ChatGPT generated the Lean implementation and proof adaptations.
+keywords:
+  - Banach algebras
+  - Kaplansky's problem
+  - spectral isometries
+  - Jordan homomorphisms
+  - Lean 4
+  - formalization
+references:
+  - type: article
+    title: Spectral isometries and invertibility preservers on Banach algebras
+    authors:
+      - family-names: Aznay
+        given-names: Zakariae
+      - family-names: Chabbabi
+        given-names: Fadil
+    year: 2026
+    url: https://arxiv.org/abs/2611.26462v1
