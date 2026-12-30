@@ -102,9 +102,10 @@ automation:
         statements, designed proof adaptations, wrote the proof and additional
         checks, and prepared the comparison files and documentation.
       prompting_notes: >-
-        Bojan Kuzma initiated the project, specified the target result and
-        requested a close examination of assumptions, statement fidelity,
-        proof completeness and dependencies.
+        Ilja Gogić and Bojan Kuzma initiated the project and specified the
+        target statements and verification goals. These goals included a
+        close examination of assumptions, statement fidelity, proof
+        completeness and dependencies.
   notes: >-
     Ilja Gogić and Bojan Kuzma are equal coauthors of the formalization,
     listed alphabetically by surname. Bojan Kuzma maintains the repository.
