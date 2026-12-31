@@ -28,7 +28,7 @@ Here $A$ is semisimple. The Jacobson radical of $B$ contains the nonzero ideal $
 
 ## The solution
 
-In their preprint [*Spectral isometries and invertibility preservers on Banach algebras*](https://arxiv.org/abs/2611.26462v1), submitted to arXiv on 19 November 2026, **Zakariae Aznay and Fadil Chabbabi** answered this last question affirmatively, resolving Kaplansky’s problem for unital complex-linear surjections onto semisimple Banach algebras.
+In their preprint [*Spectral isometries and invertibility preservers on Banach algebras*](https://arxiv.org/abs/2611.26462v1), submitted to arXiv on 19 November 2026, **Zakariae Aznay and Fadil Chabbabi** (using OpenAI’s ChatGPT) answered this last question affirmatively, resolving Kaplansky’s problem for unital complex-linear surjections onto semisimple Banach algebras.
 
 > **Theorem (Aznay–Chabbabi, [Corollary 5.4(i)](https://arxiv.org/html/2611.26462v1#S5.Thmtheorem4), forward implication for unital maps).** Let $A$ and $B$ be complex unital Banach algebras with units of norm one, and suppose that $B$ is semisimple. Let $T\colon A\to B$ be a surjective complex-linear map satisfying $T(1_A)=1_B$. Suppose that
 >
