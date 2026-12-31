@@ -24,11 +24,15 @@ The map $T$ is a unital complex-linear bijection. If $D$ is invertible, then $a\
 
 $$T(E_{22}^2)=E_{12}\ne 0=T(E_{22})^2.$$
 
-Here $A$ is semisimple. The Jacobson radical of $B$ contains the nonzero ideal $N$ since $N^2=0$. **Does semisimplicity of $B$ alone suffice?**
+Here $A$ is semisimple. The Jacobson radical of $B$ contains the nonzero ideal $N$ since $N^2=0$.
+
+Aupetit conjectured that the answer to Kaplansky’s question is affirmative when both algebras are semisimple (see [Brešar and Šemrl, Conjecture 1.1](https://doi.org/10.1016/j.exmath.2007.11.004)).
+
+**Does semisimplicity of $B$ alone suffice?**
 
 ## The solution
 
-In their preprint [*Spectral isometries and invertibility preservers on Banach algebras*](https://arxiv.org/abs/2611.26462v1), submitted to arXiv on 19 November 2026, **Zakariae Aznay and Fadil Chabbabi** (using OpenAI’s ChatGPT) answered this last question affirmatively, resolving Kaplansky’s problem for unital complex-linear surjections onto semisimple Banach algebras.
+In their preprint [*Spectral isometries and invertibility preservers on Banach algebras*](https://arxiv.org/abs/2611.26462v1), submitted to arXiv on 19 November 2026, **Zakariae Aznay and Fadil Chabbabi** (using OpenAI’s ChatGPT) proved the Kaplansky–Aupetit conjecture without assuming that the domain is semisimple.
 
 > **Theorem (Aznay–Chabbabi, [Corollary 5.4(i)](https://arxiv.org/html/2611.26462v1#S5.Thmtheorem4), forward implication for unital maps).** Let $A$ and $B$ be complex unital Banach algebras with units of norm one, and suppose that $B$ is semisimple. Let $T\colon A\to B$ be a surjective complex-linear map satisfying $T(1_A)=1_B$. Suppose that
 >
