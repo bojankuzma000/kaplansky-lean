@@ -32,7 +32,7 @@ Aupetit conjectured that the answer to Kaplansky’s question is affirmative whe
 
 ## The solution
 
-In their preprint [*Spectral isometries and invertibility preservers on Banach algebras*](https://arxiv.org/abs/2611.26462v1), submitted to arXiv on 19 November 2026, **Zakariae Aznay and Fadil Chabbabi** (using OpenAI’s ChatGPT) proved the Kaplansky–Aupetit conjecture without assuming that the domain is semisimple.
+In their preprint [*Spectral isometries and invertibility preservers on Banach algebras*](https://arxiv.org/abs/2611.26462v1), submitted to arXiv on 19 November 2026, **Zakariae Aznay and Fadil Chabbabi** (using OpenAI’s ChatGPT) present a proof of the Kaplansky–Aupetit conjecture without assuming that the domain is semisimple
 
 > **Theorem (Aznay–Chabbabi, [Corollary 5.4(i)](https://arxiv.org/html/2611.26462v1#S5.Thmtheorem4), forward implication for unital maps).** Let $A$ and $B$ be complex unital Banach algebras with units of norm one, and suppose that $B$ is semisimple. Let $T\colon A\to B$ be a surjective complex-linear map satisfying $T(1_A)=1_B$. Suppose that
 >
@@ -109,6 +109,22 @@ lake comparator --paranoid
 ```
 
 Comparator uses [comparator.json](comparator.json) to select the seven declarations. The reference file will emit the seven expected placeholder warnings. No unspecified definitions are supplied to Comparator. This check compares formal statements and checks proofs. Assessing the match with the intended mathematics also requires reading the statements.
+
+## Historical background
+
+Two classical results help explain why Kaplansky asked about squares. By the [Gleason–Kahane–Żelazko theorem](https://www.ms.uky.edu/~larry/paper.dir/karmiel.pdf#page=2), a unital linear map preserving invertibility is multiplicative if its target is commutative and semisimple. [Marcus and Purves (1959)](https://doi.org/10.4153/CJM-1959-039-4) showed that a unital linear map on $M_n(\mathbb{C})$ preserving invertibility is either multiplicative or antimultiplicative. Both possibilities give the same identity for squares.
+
+[Russo’s example (1966)](https://doi.org/10.1090/S0002-9939-1966-0198269-4) complements the example above. His unital linear injection from $M_2(\mathbb{C})$ into $M_4(\mathbb{C})$ preserves spectra but fails to preserve squares. Here both algebras are semisimple. The missing hypothesis is surjectivity.
+
+In two important special cases the domain could be any unital Banach algebra. [Aupetit (1979)](https://doi.org/10.2140/pjm.1979.85.11) obtained the Jordan conclusion when the target admits a separating family of finite-dimensional irreducible representations. [Mathieu and Schulz (2023)](https://doi.org/10.4064/sm230101-27-3) obtained it when the target is a $C^*$-algebra with a faithful family of tracial states.
+
+For maps between $C^*$-algebras, [Choi, Hadwin, Nordgren, Radjavi and Rosenthal (1984)](https://doi.org/10.1016/0022-1236(84)90060-0) proved the result under the additional assumption that the map preserves the involution. For full algebras of bounded operators on Banach spaces, [Jafarian and Sourour (1986)](https://doi.org/10.1016/0022-1236(86)90073-X) treated surjections preserving spectra, and [Sourour (1996)](https://doi.org/10.1090/S0002-9947-96-01428-6) treated unital bijections preserving invertibility.
+
+[Brešar and Šemrl (1998)](https://doi.org/10.1307/mmj/1030132294) used preservation of idempotents to settle the problem for maps from a von Neumann algebra onto a unital standard operator algebra. [Cui and Hou (2004)](https://doi.org/10.1007/s10114-004-0312-8) kept the von Neumann algebra hypothesis on the domain and allowed any semisimple Banach algebra as the target.
+
+[Aupetit and Mouton (1994)](https://doi.org/10.4064/sm-109-1-91-100) asked whether every spectrum-preserving linear surjection between semisimple Banach algebras preserves squares. For unital linear surjections between unital $C^*$-algebras, [Mathieu and Schick (2002)](https://doi.org/10.4064/sm152-2-6) conjectured that preserving the spectral radius alone suffices. [Colbrook and Stepaniants (2026)](https://arxiv.org/abs/2610.40470) presented a proof of this conjecture.
+
+The proof formalized here uses an idea that Aznay and Chabbabi trace to [Harris (2004, Theorem 6)](https://www.ms.uky.edu/~larry/paper.dir/karmiel.pdf#page=6). To compare two multiplications on the same Banach space, one composes the two inversion maps. Aznay and Chabbabi study this composition by estimating the relative spectra of pairs of iterates.
 
 ## Production and review
 
