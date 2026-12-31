@@ -74,12 +74,11 @@ The last two formulations overlap other entries. Seven is the number of declarat
 
 - Here $A^\times$ and $B^\times$ denote the groups of invertible elements. No continuity of $T$ is assumed, and $A$ may have a nonzero radical.
 - The Jordan conclusion also follows directly from [Proposition 5.2](https://arxiv.org/html/2611.26462v1#S5.Thmtheorem2). Indeed, applying the invertibility condition to $\lambda 1_A-x$ gives $\sigma_B(Tx)\subseteq\sigma_A(x)$, and taking $\lambda=0$ gives the converse.
-- For nonzero algebras the norm-one convention entails no loss of generality. On each of $A$ and $B$, use the operator norm of left multiplication $L_a(x)=ax$.<br>
-  $\displaystyle \lVert a\rVert_L = \lVert L_a\rVert = \sup_{\lVert x\rVert\leq 1}\lVert ax\rVert,\qquad \frac{\lVert a\rVert}{\lVert 1\rVert}\leq \lVert a\rVert_L \leq \lVert a\rVert$.<br>
-  The lower bound follows by taking $x=1/\lVert 1\rVert$ and the upper bound by submultiplicativity. Since $L_{ab}=L_aL_b$ and $L_1$ is the identity operator, this equivalent norm is submultiplicative and satisfies $\lVert 1\rVert_L=1$. The algebraic operations, invertibility, spectra and Jacobson radical are unchanged. 
-  This renorming argument lies outside the Lean formalization.
 - `A →ₗ[ℂ] B` denotes a complex-linear map. Its type carries no boundedness hypothesis. The continuous linear equivalence used in the iteration is constructed after automatic continuity, injectivity and the bounded inverse theorem.
 - `NormOneClass` expresses the paper’s standing unit-norm convention. This excludes the zero algebra. The explicit `Nontrivial` instances follow from this convention, as shown in [StatementCheck.lean](StatementCheck.lean).
+- For nonzero algebras the norm-one convention entails no loss of generality. On each of $A$ and $B$, use the operator norm of left multiplication $L_a(x)=ax$.<br>
+  $\displaystyle \lVert a\rVert_L = \lVert L_a\rVert = \sup_{\lVert x\rVert\leq 1}\lVert ax\rVert,\qquad \frac{\lVert a\rVert}{\lVert 1\rVert}\leq \lVert a\rVert_L \leq \lVert a\rVert$.<br>
+  The lower bound follows by taking $x=1/\lVert 1\rVert$ and the upper bound by submultiplicativity. Since $L_{ab}=L_aL_b$ and $L_1$ is the identity operator, this equivalent norm is submultiplicative and satisfies $\lVert 1\rVert_L=1$. The algebraic operations, invertibility, spectra and Jacobson radical are unchanged. This renorming argument lies outside the Lean formalization.
 - `Ring.jacobson B = ⊥` means that the Jacobson radical vanishes. The second check in that file starts with the intersection of maximal left ideals. It expands the invertibility test into a two-sided inverse and uses only the forward implication.
 - The first check writes spectral radius as the real supremum of norms of complex spectral values. Attainment and the upper bound identify this with the radius used in the proof. Both checks express the square law using multiplication.
 - The quotient map is Mathlib’s `Ideal.Quotient.mk`. The two-sided ideal is identified pointwise with the kernel. Surjectivity is part of the input in Proposition 5.2.
