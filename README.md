@@ -112,7 +112,6 @@ Ilja Gogić and Bojan Kuzma initiated the project and specified the target state
 
 An earlier [Lean development by Matthew J. Colbrook and George Stepaniants](https://github.com/MColbrook/Proof-of-the-spectral-isometry-conjecture-for-C-star-algebras/tree/e08ba6700e58aff2ba00565b83ee24b71b226ed8) addresses spectral isometries of unital C*-algebras. The present formalization uses the Banach-algebra argument of Aznay and Chabbabi. It imports no code from that earlier project. The use of a Mathlib C*-algebra module in the imports imposes no C*-algebra assumption on A or B.
 
-The optional, manually triggered workflow `Palomar preflight` is intended for a responsible author or maintainer after public release of the source. It checks a fixed commit using Palomar’s pipeline. It cannot register the project. A skipped job is not a pass.
 
 ## Acknowledgment
 
