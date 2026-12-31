@@ -8,10 +8,10 @@ In §9 of his 1970 monograph [*Algebraic and Analytic Aspects of Operator Algebr
 
 > Formally, let $A$ and $B$ be complex unital Banach algebras and let $T\colon A\to B$ be a unital complex-linear surjection. If $T$ sends every invertible element of $A$ to an invertible element of $B$, must $T(x^2)=T(x)^2$ hold for every $x\in A$?
 
-**In general, the answer is no**, even for a bijection between commutative algebras. Let $A$ be the algebra of diagonal matrices in $M_4(\mathbb C)$ and let $B=\mathbb C I_4+N$, where $N$ is spanned by the matrix units $E_{12},E_{13},E_{14}$. Define $T\colon A\to B$ by
+**In general, the answer is no**, even for a bijection between commutative algebras. Let $A$ be the algebra of diagonal matrices in $M_4(\mathbb{C})$ and let $B=\mathbb{C} I_4+N$, where $N$ is spanned by the matrix units $E_{12},E_{13},E_{14}$. For $D\in A$ with diagonal entries $a,b,c,d$ in that order, define $T\colon A\to B$ by
 
 ```math
-T\bigl(\operatorname{diag}(a,b,c,d)\bigr)=
+T(D)=
 \begin{pmatrix}
 a & b-a & c-a & d-a \\
 0 & a & 0 & 0 \\
@@ -20,11 +20,11 @@ a & b-a & c-a & d-a \\
 \end{pmatrix}.
 ```
 
-The map $T$ is a unital complex-linear bijection. An invertible diagonal matrix has $a\ne 0$, so its image $aI_4+R$ has inverse $a^{-1}I_4-a^{-2}R$ in $B$ because $R\in N$ and $N^2=0$. Yet $T$ sends the idempotent $E_{22}$ to $E_{12}$, so
+The map $T$ is a unital complex-linear bijection. If $D$ is invertible, then $a\ne 0$, so its image $aI_4+R$ has inverse $a^{-1}I_4-a^{-2}R$ in $B$ because $R\in N$ and $N^2=0$. Yet $T$ sends the idempotent $E_{22}$ to $E_{12}$, so
 
 $$T(E_{22}^2)=E_{12}\ne 0=T(E_{22})^2.$$
 
-In this example $A$ is semisimple, but $B$ is not, since $0\ne N\subseteq\operatorname{rad}B$. **Does semisimplicity of $B$ alone suffice?**
+Here $A$ is semisimple. The Jacobson radical of $B$ contains the nonzero ideal $N$ since $N^2=0$. **Does semisimplicity of $B$ alone suffice?**
 
 ## The solution
 
