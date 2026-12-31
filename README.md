@@ -42,7 +42,7 @@ In their preprint [*Spectral isometries and invertibility preservers on Banach a
 >
 > $$T(x^2)=T(x)^2\qquad (x\in A).$$
 
-**There is no loss of generality in assuming $\lVert 1_A\rVert=\lVert 1_B\rVert=1$.** For nonzero algebras, the [equivalent norms described below](#how-to-read-the-hypotheses) give both units norm one without changing multiplication, invertibility or semisimplicity. If either algebra is zero, surjectivity forces $B=0$ and the conclusion is immediate.
+(There is no loss of generality in assuming $\lVert 1_A\rVert=\lVert 1_B\rVert=1$. For nonzero algebras, the [equivalent norms described below](#how-to-read-the-hypotheses) give both units norm one without changing multiplication, invertibility or semisimplicity. Our Lean formalization does not cover the case where $\lVert 1_A\rVert>1$ or $\lVert 1_B\rVert>1$. If either algebra is zero, surjectivity forces $B=0$ and the conclusion is immediate.)
 
 **We give a formal verification in Lean 4 of Aznay and Chabbabi’s proof of the theorem above.** We follow the authors’ proof strategy, adapting several intermediate arguments as explained below.
 
