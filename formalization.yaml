@@ -114,9 +114,11 @@ fidelity:
   divergences: >-
     The paper assumes complex algebras and units of norm one, which exclude
     the zero algebra. The explicit nontriviality hypotheses follow from this.
-    We use a resolvent maximum principle for the boundary argument, comparison
-    bounds with additive slack instead of the sharp constants of Proposition
-    3.1, and direct algebraic arguments for the square law and quotient.
+    We use a resolvent maximum principle for the boundary argument and
+    direct algebraic arguments for the square law and the quotient spectrum.
+    Our comparison estimate is weaker than Proposition 3.1. Its uniform
+    bound drops the dependence on the initial separation of the two orbits
+    in (3.3) and suffices for the subsequent coefficient arguments.
     The forward part of Corollary 5.4(i) is expressed through square
     preservation after normalization. The converse and the classification
     beyond the listed statements are outside the comparison.
